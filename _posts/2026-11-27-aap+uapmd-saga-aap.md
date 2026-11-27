@@ -7,7 +7,7 @@ timezone: "Asia/Tokyo"
 
 Seven months passed since last time I [posted about AAP 0.10 ](https://atsushieno.github.io/2026/04/28/uapmd-aap-integration.html). Many good things and some bad things happened since them, and it took a while until I post the updates. Actually I started writing this in early October so there might be some outdated info, but anyway...
 
-## June: Android and Audio Plugins: State of Union at ADC26
+## June: Android and Audio Plugins: State of Union at ADC Japan '26
 
 As I mentioned in the last post, I [had a session talk about audio plugins on Android which substantially means AAP:
 
@@ -21,7 +21,7 @@ Since ADC usually takes forever to publish the video recording (the organizers b
 
 https://www.youtube.com/watch?v=fV35uhh58YY
 
-As an outsider, I would say ADC26 was actually a huge success, surprisingly. There were about 300 attendees with many speakers as in programme and surprisingly a few staffs onsite.  It was a lot of fun with many friends both in Japan and from outside Japan (surprisingly I turned out to have many). If you are curious more about ADC Tokyo I had [another blog post in Japanese](https://zenn.dev/atsushieno/articles/fbf5b7e782fbe2), and some other [series](https://www.dtmstation.com/archives/77945.html) [of](https://www.dtmstation.com/archives/78033.html) [blog](https://www.dtmstation.com/archives/78090.html) [post](https://www.dtmstation.com/archives/78416.html) [there](https://www.dtmstation.com/archives/78676.html). I'm not going to translate mine here.
+As an outsider, I would say ADC Japan '26 was actually a huge success, surprisingly. There were about 300 attendees with many speakers as in programme and surprisingly a few staffs onsite.  It was a lot of fun with many friends both in Japan and from outside Japan (surprisingly I turned out to have many). If you are curious more about ADC Japan I had [another blog post in Japanese](https://zenn.dev/atsushieno/articles/fbf5b7e782fbe2), and some other [series](https://www.dtmstation.com/archives/77945.html) [of](https://www.dtmstation.com/archives/78033.html) [blog](https://www.dtmstation.com/archives/78090.html) [post](https://www.dtmstation.com/archives/78416.html) [there](https://www.dtmstation.com/archives/78676.html). I'm not going to translate mine here.
 
 ### UAPMD v0.5.0 supporting all essential features on AAP
 
