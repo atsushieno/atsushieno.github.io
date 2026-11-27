@@ -209,6 +209,8 @@ It took months to I finally write a blog post about this incident because, I was
 
 Now I totally understand why it takes many months or even years for some women (and of course men likewise) who were suffered from sexual harassment to confess what had happened. It is full of shame to state "I was assaulted", especially in the public space. How brave those people are. I am now at the same position - of course much less serious problem, like, no PTSD for me (yet). But I would not be surprised if there are Google fanboys and other assist powers to offend people like me (so-called "second assault").
 
+There is of course no way I can keep quiet on why I am hesitant to publish the updated AAP and UAPMD packages to the Play Store. AAP is not just my hobby project anymore. Multiple users are affected by this incident caused by Google.
+
 The incident was actually also harmful to Google itself. What they did was to intentionally block me from releasing the innovative API that Google might want to release on Android platform. But they cannot release any "competing" product like AAP anymore because IF they indeed release such products, that would prove that their behavior was to accomplish their anti-competitive activity. I have no idea how Google can recover from this damage.
 
 Anyhow, regarding AAP I would really like to focus on technical problems that has to be fixed in Android platform. If there are any further problems caused by Google Play Developer support, I will update this post to describe them. I hope Google behaves appropriately and such problems would not happen again.
